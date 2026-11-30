@@ -10,7 +10,9 @@ const root = fileURLToPath(new URL('../../', import.meta.url));
 test('packed package publishes its skill and supports fresh consumer runtime/types', async (t) => {
     const temporary = await fs.mkdtemp('/tmp/teqfw-email-package-');
     t.after(() => fs.rm(temporary, {recursive: true, force: true}));
-    const packed = JSON.parse(execFileSync('npm', ['pack', '--json', '--ignore-scripts', '--pack-destination', temporary, '--cache', path.join(temporary, 'cache')], {cwd: root, encoding: 'utf8'}))[0];
+    const packResult = JSON.parse(execFileSync('npm', ['pack', '--json', '--ignore-scripts', '--pack-destination', temporary, '--cache', path.join(temporary, 'cache')], {cwd: root, encoding: 'utf8'}));
+    const packed = Array.isArray(packResult) ? packResult[0] : packResult.files ? packResult : Object.values(packResult).find(({files}) => Array.isArray(files));
+    assert.ok(packed?.files, 'npm pack --json should return package file metadata');
     const files = packed.files.map(({path}) => path);
     assert.ok(files.includes('types.d.ts'));
     assert.ok(files.includes('.env.example'));
