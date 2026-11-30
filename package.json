@@ -2,9 +2,14 @@
   "name": "@teqfw/email",
   "version": "2.0.0",
   "type": "module",
-  "description": "Email functionality for Tequila Framework (TeqFW) applications.",
+  "description": "Reusable SMTP submission and optional localized templates for modular TeqFW applications.",
   "license": "Apache-2.0",
-  "author": "Alex Gusev <alex@teqfw.com>",
+  "author": {
+    "name": "Alex Gusev",
+    "email": "alex@flancer64.com",
+    "url": "https://github.com/flancer64"
+  },
+  "homepage": "https://github.com/teqfw/email#readme",
   "repository": {
     "type": "git",
     "url": "https://github.com/teqfw/email.git"
@@ -17,10 +22,12 @@
   },
   "keywords": [
     "email",
-    "TeqFW",
-    "Tequila Framework",
-    "JavaScript",
-    "template"
+    "teqfw",
+    "tequila framework",
+    "javascript",
+    "template",
+    "modular applications",
+    "agent skills"
   ],
   "dependencies": {
     "@teqfw/cfg": "^2.1.0",
