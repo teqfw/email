@@ -3,6 +3,12 @@
 This changelog starts with the 2.x generation. Legacy 0.x sources remain on the
 `v0.x` branch.
 
+
+## 2.0.1 - 2026-11-30
+
+- Align package documentation, local TeqFW icon, metadata, and Agent Skill discovery with the shared platform identity.
+- Update package-test compatibility with npm 12 and refine SMTP socket type declarations.
+
 ## 2.0.0
 
 ### Breaking changes
