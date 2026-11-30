@@ -21,13 +21,13 @@
     "node": ">=20"
   },
   "keywords": [
-    "email",
     "teqfw",
-    "tequila framework",
+    "tequila-framework",
+    "modular-applications",
+    "agent-skills",
+    "email",
     "javascript",
-    "template",
-    "modular applications",
-    "agent skills"
+    "template"
   ],
   "dependencies": {
     "@teqfw/cfg": "^2.1.0",

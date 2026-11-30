@@ -12,7 +12,7 @@ Reusable SMTP submission and optional localized templates give Node.js applicati
 
 ## Why use it
 
-Application features submit prepared text or HTML, or render localized templates. The host controls configuration, credentials and recipients.
+Application features share one submission path for prepared text or HTML and localized templates. The host controls configuration, credentials and recipients.
 
 ## Getting started
 
